@@ -54,7 +54,7 @@ function Form() {
         <img src="/genius-minds-logo.png" alt="Genius Minds" className="h-12 w-auto rounded-lg" />
       </div>
 
-      <div className="overflow-hidden rounded-2xl border border-line shadow-lg shadow-black/5">
+      <div className="overflow-hidden rounded-2xl border border-line shadow-sm">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src="/images/education-illustration.jpg"
@@ -98,12 +98,12 @@ function Form() {
           </p>
         )}
 
-        <button type="submit" disabled={busy} className="flex w-full items-center justify-center gap-2 rounded-xl bg-gradient-brand px-4 py-2.5 text-sm font-semibold text-white shadow-lg shadow-brand/25 transition-all hover:shadow-brand/40 disabled:opacity-60">
+        <button type="submit" disabled={busy} className="flex w-full items-center justify-center gap-2 rounded-lg bg-brand px-4 py-2.5 text-sm font-semibold text-white shadow-sm shadow-brand/25 transition-all hover:bg-brand-strong disabled:opacity-60">
           {busy ? <Loader2 className="h-4 w-4 animate-spin" /> : <LogIn className="h-4 w-4" />} Sign in
         </button>
       </form>
 
-      <div className="mt-6 rounded-2xl border border-line bg-surface-2/50 p-4">
+      <div className="mt-6 rounded-2xl border border-line bg-surface-2/60 p-4">
         <p className="mb-2.5 text-xs font-semibold uppercase tracking-wide text-muted">Demo accounts — one-click fill</p>
         <div className="grid grid-cols-2 gap-2">
           {DEMO.map((d) => (

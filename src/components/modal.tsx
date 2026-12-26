@@ -17,7 +17,7 @@ export function Modal({ open, onClose, title, children, wide }: {
 
   return (
     <div className="fixed inset-0 z-[90] flex items-end justify-center sm:items-center">
-      <div className="absolute inset-0 bg-black/55 backdrop-blur-sm" onClick={onClose} />
+      <div className="absolute inset-0 bg-gray-900/40 backdrop-blur-[2px]" onClick={onClose} />
       <div role="dialog" aria-modal="true" aria-label={title}
         className={cn("relative max-h-[92vh] w-full overflow-y-auto rounded-t-2xl border border-line bg-surface p-6 shadow-2xl animate-fade-up sm:rounded-2xl", wide ? "sm:max-w-2xl" : "sm:max-w-md")}>
         <div className="mb-5 flex items-center justify-between">

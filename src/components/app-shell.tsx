@@ -5,12 +5,11 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import {
   LayoutDashboard, Users, Briefcase, GraduationCap, ClipboardCheck, CalendarClock,
-  Award, IndianRupee, Megaphone, Settings, Menu, X, ChevronDown, LogOut, Bell, Sun, Moon,
+  Award, IndianRupee, Megaphone, Settings, Menu, X, ChevronDown, LogOut, Bell,
 } from "lucide-react";
 import { cn, initials, avatarColor } from "@/lib/utils";
 import { useStore } from "@/lib/store";
 export type Role = "admin" | "teacher" | "student" | "parent";
-import { ThemeToggle } from "@/components/theme-toggle";
 import { Toaster } from "@/components/toast";
 
 interface ShellUser { id: string; name: string; email: string; role: Role; }
@@ -114,9 +113,9 @@ export function AppShell({ user, children }: { user: ShellUser; children: React.
       {/* Mobile drawer */}
       {drawer && (
         <div className="fixed inset-0 z-50 lg:hidden">
-          <div className="absolute inset-0 bg-black/50 backdrop-blur-sm" onClick={() => setDrawer(false)} />
+          <div className="absolute inset-0 bg-gray-900/40 backdrop-blur-sm" onClick={() => setDrawer(false)} />
           <aside className="absolute inset-y-0 left-0 w-72 bg-surface shadow-2xl animate-fade-up">{sidebar}</aside>
-          <button onClick={() => setDrawer(false)} aria-label="Close menu" className="absolute right-4 top-4 rounded-lg p-2 text-white hover:bg-white/10">
+          <button onClick={() => setDrawer(false)} aria-label="Close menu" className="absolute right-4 top-4 rounded-lg bg-white/90 p-2 text-foreground shadow-md ring-1 ring-line hover:bg-white">
             <X className="h-5 w-5" />
           </button>
         </div>
@@ -124,7 +123,7 @@ export function AppShell({ user, children }: { user: ShellUser; children: React.
 
       <div className="lg:pl-64">
         {/* Topbar */}
-        <header className="sticky top-0 z-30 flex h-16 items-center gap-3 border-b border-line bg-surface/85 px-4 backdrop-blur lg:px-8">
+        <header className="sticky top-0 z-30 flex h-16 items-center gap-3 border-b border-line bg-surface/90 px-4 shadow-[0_1px_2px_rgba(16,24,40,0.04)] backdrop-blur lg:px-8">
           <button onClick={() => setDrawer(true)} aria-label="Open menu" className="rounded-lg p-2 text-muted hover:bg-surface-2 hover:text-foreground lg:hidden">
             <Menu className="h-5 w-5" />
           </button>
@@ -140,8 +139,6 @@ export function AppShell({ user, children }: { user: ShellUser; children: React.
             <Bell className="h-5 w-5" />
             <span className="absolute right-1.5 top-1.5 h-2 w-2 rounded-full bg-gradient-brand animate-pulse-dot" />
           </Link>
-
-          <ThemeToggle />
 
           <div className="relative" ref={menuRef}>
             <button onClick={() => setMenu(!menu)} aria-haspopup="menu" aria-expanded={menu}
@@ -182,10 +179,10 @@ function NavItem({ href, label, icon: Icon, active }: { href: string; label: str
       aria-current={active ? "page" : undefined}
       className={cn(
         "flex items-center gap-3 rounded-xl px-3 py-2 text-sm font-medium transition-all",
-        active ? "bg-gradient-brand text-white shadow-md shadow-brand/25" : "text-muted hover:bg-surface-2 hover:text-foreground",
+        active ? "bg-brand-soft font-semibold text-brand-strong ring-1 ring-brand/15" : "text-muted hover:bg-surface-2 hover:text-foreground",
       )}
     >
-      <Icon className={cn("h-[18px] w-[18px]", active ? "text-white" : "")} />
+      <Icon className={cn("h-[18px] w-[18px]", active ? "text-brand" : "")} />
       {label}
     </Link>
   );
