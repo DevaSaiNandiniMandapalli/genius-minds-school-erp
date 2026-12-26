@@ -6,6 +6,7 @@ import { ClipboardCheck, IndianRupee, Award, CalendarDays, Megaphone, Users } fr
 import type { SessionUser } from "@/lib/store";
 import { useStore, getMyStudents, todayISO } from "@/lib/store";
 import { StatCard, Badge, EmptyState, Avatar } from "@/components/ui";
+import { WelcomeBanner } from "@/components/welcome-banner";
 import { formatMoney, formatDate, DAY_NAMES } from "@/lib/utils";
 
 export function PortalDashboard({ user }: { user: SessionUser }) {

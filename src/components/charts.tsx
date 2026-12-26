@@ -63,8 +63,8 @@ export function AttendanceTrendChart({ data }: { data: Array<{ date: string; pct
       <svg viewBox={`0 0 ${W} ${H}`} className="h-auto w-full" role="img" aria-label="Attendance trend">
         <defs>
           <linearGradient id="attGrad" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stopColor={ACCENT} stopOpacity={0.4} />
-            <stop offset="100%" stopColor={ACCENT} stopOpacity={0.02} />
+            <stop offset="0%" stopColor={BRAND} stopOpacity={0.4} />
+            <stop offset="100%" stopColor={BRAND} stopOpacity={0.02} />
           </linearGradient>
         </defs>
         {[0, 25, 50, 75, 100].map((t) => (
@@ -81,10 +81,10 @@ export function AttendanceTrendChart({ data }: { data: Array<{ date: string; pct
           ) : null,
         )}
         <path d={area} fill="url(#attGrad)" />
-        <path d={line} fill="none" stroke={ACCENT} strokeWidth={2.5} strokeLinecap="round" />
+        <path d={line} fill="none" stroke={BRAND} strokeWidth={2.5} strokeLinecap="round" />
         {pts.map(([px, py], i) => (
           <g key={i}>
-            <circle cx={px} cy={py} r={hover && Math.abs(hover.px - px) < 3 ? 5 : 3} fill={ACCENT} />
+            <circle cx={px} cy={py} r={hover && Math.abs(hover.px - px) < 3 ? 5 : 3} fill={BRAND} />
             <circle
               cx={px} cy={py} r={14} fill="transparent" className="cursor-pointer"
               onMouseEnter={() => setHover({ px, py, label: data[i].date.slice(5), value: data[i].pct + "%" })}
