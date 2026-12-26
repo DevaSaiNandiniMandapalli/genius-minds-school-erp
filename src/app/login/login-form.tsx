@@ -48,8 +48,8 @@ function Form() {
   }
 
   return (
-    <div className="w-full max-w-md">
-      <h2 className="font-display text-2xl font-bold text-foreground">Welcome back</h2>
+    <div className="w-full max-w-sm">
+      <h2 className="font-display text-2xl font-bold tracking-tight text-foreground">Welcome back</h2>
       <p className="mt-1.5 text-sm text-muted">Sign in to your Genius Minds workspace</p>
 
       <form onSubmit={submit} className="mt-6 space-y-4">

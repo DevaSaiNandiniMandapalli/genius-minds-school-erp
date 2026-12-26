@@ -9,7 +9,7 @@ const jakarta = Plus_Jakarta_Sans({ subsets: ["latin"], variable: "--font-jakart
 export const metadata: Metadata = {
   title: { default: "Genius Minds ERP", template: "%s · Genius Minds ERP" },
   description: "Premium school management platform — students, academics, attendance, fees and staff in one place.",
-  icons: { icon: "/genius-minds-logo.png" },
+  icons: { icon: "/genius-minds-icon.png" },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

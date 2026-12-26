@@ -75,8 +75,8 @@ export function AppShell({ user, children }: { user: ShellUser; children: React.
       <div className="flex h-16 items-center border-b border-line px-5">
         <Link href="/dashboard" className="flex items-center gap-2.5">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/genius-minds-logo.png" alt="Genius Minds" className="h-8 w-auto rounded-md" />
-          <span className="font-display text-sm font-bold text-foreground">ERP</span>
+          <img src="/genius-minds-mark.png" alt="Genius Minds" className="h-8 w-auto" />
+          <span className="font-display text-base font-bold tracking-tight text-foreground">Genius Minds</span>
         </Link>
       </div>
       <nav className="flex-1 space-y-6 overflow-y-auto px-3 py-5" aria-label="Main navigation">
@@ -128,9 +128,10 @@ export function AppShell({ user, children }: { user: ShellUser; children: React.
             <Menu className="h-5 w-5" />
           </button>
 
-          <div className="lg:hidden flex items-center gap-2">
+          <div className="flex items-center gap-2 lg:hidden">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/genius-minds-logo.png" alt="Genius Minds" className="h-7 w-auto rounded-md" />
+            <img src="/genius-minds-mark.png" alt="Genius Minds" className="h-6 w-auto" />
+            <span className="font-display text-sm font-bold tracking-tight text-foreground">Genius Minds</span>
           </div>
 
           <div className="flex-1" />
