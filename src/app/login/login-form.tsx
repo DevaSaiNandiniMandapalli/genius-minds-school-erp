@@ -49,21 +49,7 @@ function Form() {
 
   return (
     <div className="w-full max-w-md">
-      <div className="mb-8 flex items-center justify-center gap-3">
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/genius-minds-logo.png" alt="Genius Minds" className="h-12 w-auto rounded-lg" />
-      </div>
-
-      <div className="overflow-hidden rounded-2xl border border-line shadow-sm">
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src="/images/education-illustration.jpg"
-          alt="Learning at Genius Minds"
-          className="h-40 w-full object-cover transition-transform duration-500 hover:scale-[1.03]"
-        />
-      </div>
-
-      <h2 className="mt-8 font-display text-2xl font-bold text-foreground">Welcome back</h2>
+      <h2 className="font-display text-2xl font-bold text-foreground">Welcome back</h2>
       <p className="mt-1.5 text-sm text-muted">Sign in to your Genius Minds workspace</p>
 
       <form onSubmit={submit} className="mt-6 space-y-4">
